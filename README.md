@@ -72,7 +72,7 @@ Airbase is a modern spend management platform for finance teams that combines ac
 
 Everything profiled for Airbase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/airbase/](https://apis.io/providers/airbase/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (10)
 
 - [Airbase Bills & AP Automation API](https://apis.io/apis/airbase/airbase-bills-ap-api/) — Programmatically create, list, retrieve, and update bills and vendor invoices flowing through Airbase's AP automation - including bill line items, approval…
 - [Airbase Purchase Requests & Orders API](https://apis.io/apis/airbase/airbase-purchase-orders-api/) — Create and track guided purchase requests and purchase orders, including intake details, line items, vendor and GL coding, budget checks, and the approval…
@@ -83,15 +83,40 @@ Everything profiled for Airbase is published on APIs.io rather than in this repo
 - [Airbase Approvals API](https://apis.io/apis/airbase/airbase-approvals-api/) — Inspect and act on the multi-step approval workflows that gate purchase requests, bills, cards, and reimbursements - approvers, policy rules, current state,…
 - [Airbase GL & Accounting Sync API](https://apis.io/apis/airbase/airbase-gl-accounting-sync-api/) — Read and push general-ledger coding and accounting records so spend stays in sync with the ERP/GL. Airbase promotes a REST API specifically for building…
 - [Airbase Webhooks Management API](https://apis.io/apis/airbase/airbase-webhooks-api/) — Register and manage webhook subscriptions so external systems receive Airbase events - for example a purchase request being approved or a workflow…
+- [Airbase API](https://apis.io/apis/airbase/airbase-api/) — Airbase API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-07); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApihubWebhooksV1EventsIdResponse](https://apis.io/schemas/airbase/airbase-get-apihub-webhooks-v1-events-id-response/)
+- [PatchComplianceV2CompaniesCompanyidClientonboardingBillingco](https://apis.io/schemas/airbase/airbase-patch-compliance-v2-companies-companyid-clientonboarding-billingco/)
+- [PostCompaniesCompanyidEmployeesEmployeeidSkilldocumentsReque](https://apis.io/schemas/airbase/airbase-post-companies-companyid-employees-employeeid-skilldocuments-reque/)
+- [PostComplianceV1CompaniesCompanyidClientonboardingBillingReq](https://apis.io/schemas/airbase/airbase-post-compliance-v1-companies-companyid-clientonboarding-billing-req/)
+- [PutApihubPerformancemanagementV1CompaniesB6001Assessmentorde](https://apis.io/schemas/airbase/airbase-put-apihub-performancemanagement-v1-companies-b6001-assessmentorde/)
+- [PutPerformancemanagementV1CompaniesB6001AssessmentordersCall](https://apis.io/schemas/airbase/airbase-put-performancemanagement-v1-companies-b6001-assessmentorders-call/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Airbase Context](https://apis.io/jsonld/airbase/airbase-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Airbase API Rules](https://apis.io/rules/airbase/airbase-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Airbase Authentication](https://apis.io/security/airbase/airbase-authentication/)
 - [Airbase Domain Security](https://apis.io/security/airbase/airbase-domain-security/)
 
 #### Plans and pricing (1)
@@ -118,6 +143,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.airbase.com/)
 - [Documentation](https://developer.airbase.io/)
+- [Getting started](https://developer.paylocity.com/integrations/reference/partner-onboarding-api/llms.txt)
+- [Terms of service](https://www.paylocity.com/terms-and-conditions/)
+- [Privacy policy](https://www.paylocity.com/company/protecting-our-clients/privacy-center/)
 - [GitHub](https://github.com/Airbase)
 - [Status](https://status.airbase.com/)
 
