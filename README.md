@@ -118,19 +118,21 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.airbase.com/)
 - [Documentation](https://developer.airbase.io/)
+- [GitHub](https://github.com/Airbase)
+- [Status](https://status.airbase.com/)
 
 ## API Evangelist rating
 
-**Kin Score 6.7** — minimal · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 7.8** — minimal · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 4.8 |
+| Operational transparency | 5.3 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 4.3 |
+| Access clarity | 5.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -157,12 +159,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 0.0** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/airbase/](https://apis.io/providers/airbase/).
 
